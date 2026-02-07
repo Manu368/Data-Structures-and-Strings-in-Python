@@ -1,0 +1,45 @@
+📚 Program 1: Student Marks Dictionary Lookup
+✔ Functionality
+
+This program:
+
+Stores student names and marks using a dictionary
+
+Accepts a student name as input from the user
+
+Checks whether the student name exists in the dictionary
+
+Displays the student marks if found
+
+Displays "Student not found" if name does not exist
+
+🧾 Example
+
+Enter a student name: Manu
+
+Manu is 75
+
+OR
+
+Enter a student name: Rahul
+
+Student not found.
+
+🔢 Program 2: List Slicing and Reverse Sorting
+✔ Functionality
+
+This program:
+
+Creates a list of numbers from 1 to 10
+
+Extracts the first five elements using list slicing
+
+Sorts the extracted elements in reverse (descending) order
+
+Displays the final list
+
+🧾 Example
+
+Output:
+
+[5, 4, 3, 2, 1]
